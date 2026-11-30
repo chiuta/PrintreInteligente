@@ -1,5 +1,9 @@
 # Jurnal de modificări — Printre inteligențe
 
+## 2.3.4 — 2026-11-30
+
+fff-kit 1.8.2 + fff-texturi 1.2.0: bara de distribuire strânsă implicit pe orice ecran; «Buy Me a Coffee» apare după câteva minute de utilizare activă, fără să acopere alte elemente; contrast garantat (WCAG) pentru textul de pe texturile fractale.
+
 ## 2.3.3 — 2026-11-19
 
 - Fundalul animat: cu «mișcare redusă» activată în sistem (`prefers-reduced-motion`), `BGFX.setMode('off')` rula înaintea lui `BGFX.init()` (introul cinematic amână inițializarea), iar bucla de desen citea un context nul și arunca `Cannot read properties of null (reading 'clearRect')` la fiecare cadru până la pornirea efectelor; bucla nu mai desenează cât timp canvas-ul nu e inițializat, iar `init()` o repornește (constatat de bateria adversarială din 19 noiembrie 2026; verificat înainte/după cu mișcare redusă emulată în Chromium: erorile de pagină dispar)
