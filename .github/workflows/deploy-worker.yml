@@ -23,7 +23,9 @@ jobs:
   deploy:
     runs-on: ubuntu-26.04
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false   # tokenul depozitului nu rămâne în .git/config pentru pașii următori (wrangler nu are nevoie de el)
       - name: Verifică secretele
         id: s
         env:
@@ -43,7 +45,7 @@ jobs:
         run: printf '\n[[kv_namespaces]]\nbinding = "RATELIMIT_KV"\nid = "%s"\n' "$K" >> wrangler.toml
       - name: Deploy worker
         if: steps.s.outputs.ok == 'true'
-        uses: cloudflare/wrangler-action@v3
+        uses: cloudflare/wrangler-action@9acf94ace14e7dc412b076f2c5c20b8ce93c79cd # v3.15.0 (acțiune terță care primește tokenul Cloudflare: fixată pe commit)
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
