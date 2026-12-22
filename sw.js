@@ -10,14 +10,16 @@
 /* Printre inteligențe — Service Worker v11
    DOCUMENT = network-first (o reîncărcare aduce mereu ultima versiune; evită „cache zombi").
    Restul asset-urilor = cache-first cu populare leneșă. Include kill-switch. */
-const CACHE = 'pi-v27';
+const CACHE = 'pi-v27.u1';
 const ROOT = self.registration.scope;               // rădăcina aplicației (ex. …/PrintreInteligente/), nu rădăcina originii
 const ROOT_PATH = new URL(ROOT).pathname;
 const SHELL = [ROOT];
 
+/*fff-upd*/self.addEventListener('message',function(e){if(e.data&&(e.data==='SKIP_WAITING'||e.data.type==='SKIP_WAITING'))self.skipWaiting();});
+self.addEventListener('fetch',function(e){var u=new URL(e.request.url);if(e.request.method==='GET'&&u.origin===self.location.origin&&u.pathname.endsWith('/version.json')){e.stopImmediatePropagation();e.respondWith(fetch(e.request,{cache:'no-store'}));}});
 self.addEventListener('install', e => {
   e.waitUntil(
-    caches.open(CACHE).then(c => Promise.allSettled(SHELL.map(u => c.add(u)))).then(() => self.skipWaiting())
+    caches.open(CACHE).then(c => Promise.allSettled(SHELL.map(u => c.add(new Request(u,{cache:'reload'})))))
   );
 });
 

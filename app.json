@@ -50,13 +50,13 @@
     "printreinteligente.reader-state",
     "printreinteligente.ui-lang"
   ],
-  "sizeBytes": 3655382,
-  "sha256": "1f8c4c1c524c47fc490afa3b74139691e1e92caa4974cfc46b9d2e8fa1672ff2",
+  "sizeBytes": 3657820,
+  "sha256": "e97f0838381a49d5752bf6cade64e7ba0e4763e7d92d93e71604ec0a128d4397",
   "csp": {
     "present": true,
     "directives": {
       "default-src": "'none'",
-      "script-src": "'self' sha256×25",
+      "script-src": "'self' sha256×26",
       "style-src": "'self' 'unsafe-inline'",
       "img-src": "'self' data: blob: https://alexio.tf",
       "font-src": "'self' data:",
