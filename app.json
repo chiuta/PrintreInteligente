@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "slug": "PrintreInteligente",
+  "slug": "printreinteligente",
   "name": "Printre inteligențe — roman SF despre Artemis 2, recenzat de stele & hipercivilizații",
   "version": "2.3.4",
   "updated": "2026-11-30",
@@ -50,13 +50,13 @@
     "printreinteligente.reader-state",
     "printreinteligente.ui-lang"
   ],
-  "sizeBytes": 3657820,
-  "sha256": "82d2aa12ffdc53eb27f1539db18ce65c8d961ef99b9e05eed8b79f47527875b0",
+  "sizeBytes": 3658371,
+  "sha256": "96f57547a63d90a7aa29de0f96aaffd5bc6965730c1f16628acf3f2e8d61ddf0",
   "csp": {
     "present": true,
     "directives": {
       "default-src": "'none'",
-      "script-src": "'self' sha256×26",
+      "script-src": "'self' sha256×27",
       "style-src": "'self' 'unsafe-inline'",
       "img-src": "'self' data: blob: https://alexio.tf",
       "font-src": "'self' data:",
