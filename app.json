@@ -50,8 +50,8 @@
     "printreinteligente.reader-state",
     "printreinteligente.ui-lang"
   ],
-  "sizeBytes": 3658371,
-  "sha256": "96f57547a63d90a7aa29de0f96aaffd5bc6965730c1f16628acf3f2e8d61ddf0",
+  "sizeBytes": 3658652,
+  "sha256": "8c18db05cf88db057e7e96f343e926914fa4a32323edfc97649c6125f3bc01c7",
   "csp": {
     "present": true,
     "directives": {
