@@ -2,8 +2,8 @@
   "schema": 1,
   "slug": "printreinteligente",
   "name": "Printre inteligențe — roman SF despre Artemis 2, recenzat de stele & hipercivilizații",
-  "version": "2.3.4",
-  "updated": "2026-11-30",
+  "version": "2.3.5",
+  "updated": "2026-12-23",
   "description": "Ceasul de la Cape Canaveral arăta 18:35 EDT — unsprezece minute după ora programată — când megaracheta Space Launch System s-a desprins de rampa de lansare cu u…",
   "egress": [
     {
@@ -50,8 +50,8 @@
     "printreinteligente.reader-state",
     "printreinteligente.ui-lang"
   ],
-  "sizeBytes": 3658652,
-  "sha256": "8c18db05cf88db057e7e96f343e926914fa4a32323edfc97649c6125f3bc01c7",
+  "sizeBytes": 3663646,
+  "sha256": "ec6a8ffb7d569ecfee01d45e25336df1e99a6ef5e41c0363dc3a48ecfdfd812e",
   "csp": {
     "present": true,
     "directives": {
