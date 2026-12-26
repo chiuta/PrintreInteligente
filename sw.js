@@ -18,8 +18,9 @@ const SHELL = [ROOT];
 /*fff-upd*/self.addEventListener('message',function(e){if(e.data&&(e.data==='SKIP_WAITING'||e.data.type==='SKIP_WAITING'))self.skipWaiting();});
 self.addEventListener('fetch',function(e){var u=new URL(e.request.url);if(e.request.method==='GET'&&u.origin===self.location.origin&&u.pathname.endsWith('/version.json')){e.stopImmediatePropagation();e.respondWith(fetch(e.request,{cache:'no-store'}));}});
 self.addEventListener('install', e => {
+  // dacă pagina nu se descarcă, instalarea eșuează și rămân worker-ul și cache-ul vechi
   e.waitUntil(
-    caches.open(CACHE).then(c => Promise.allSettled(SHELL.map(u => c.add(new Request(u,{cache:'reload'})))))
+    caches.open(CACHE).then(c => c.addAll(SHELL.map(u => new Request(u,{cache:'reload'}))))
   );
 });
 
